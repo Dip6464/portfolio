@@ -1,0 +1,207 @@
+.navbar {
+  position: fixed;
+  top: 20px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: min(94%, 1320px);
+  height: 75px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding: 0 30px;
+
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid var(--border);
+  border-radius: 18px;
+
+  z-index: 1000;
+}
+
+.logo{
+  font-family: var(--font-mono);
+  font-size:24px;
+  font-weight:600;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.logo span{
+  color: var(--accent);
+}
+
+.nav-links{
+  display:flex;
+  gap:clamp(14px, 2.2vw, 35px);
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.nav-links a{
+  font-family: var(--font-mono);
+  color: var(--text-dim);
+  font-size: 14px;
+  font-weight:500;
+  white-space: nowrap;
+  transition:.3s;
+  position:relative;
+}
+
+.nav-links a:hover{
+  color: var(--text);
+}
+
+.nav-links a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:-6px;
+
+width:0;
+
+height:2px;
+
+background: var(--accent);
+
+transition:.35s;
+
+}
+
+.nav-links a:hover::after{
+
+width:100%;
+
+}
+
+.nav-actions{
+
+display:flex;
+
+align-items:center;
+
+gap:14px;
+
+flex-shrink:0;
+
+}
+
+.github-btn{
+
+width:44px;
+
+height:44px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-shrink:0;
+
+background: rgba(255,255,255,.05);
+
+border: 1px solid var(--border);
+
+color: var(--text);
+
+font-size:18px;
+
+transition:.35s;
+
+}
+
+.github-btn:hover{
+
+background: var(--accent);
+
+color: var(--bg);
+
+border-color: var(--accent);
+
+transform:translateY(-4px);
+
+}
+
+.resume-btn{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+padding:13px 22px;
+
+border: 1px solid var(--accent);
+
+border-radius:12px;
+
+background: var(--accent-soft);
+
+color: var(--accent);
+
+font-family: var(--font-mono);
+
+font-size: 14px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.resume-btn:hover{
+
+background: var(--accent);
+
+color: var(--bg);
+
+transform:translateY(-4px);
+
+box-shadow:0 0 25px var(--accent-glow);
+
+}
+
+@media (max-width: 1180px){
+  .nav-links{
+    gap:14px;
+  }
+  .nav-links a{
+    font-size:13px;
+  }
+  .resume-btn .btn-label{
+    display:none;
+  }
+  .resume-btn{
+    padding:13px 14px;
+  }
+}
+
+@media (max-width: 900px){
+  .nav-links{
+    display:none;
+  }
+}
+
+@media (max-width: 480px){
+  .navbar{
+    padding:0 18px;
+  }
+  .logo{
+    font-size:20px;
+  }
+}

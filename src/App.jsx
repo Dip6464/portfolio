@@ -1,18 +1,22 @@
 import "./App.css";
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Stats from "./components/Stats";
-import About from "./components/About";
-import Skills from "./components/Skills";
-import Projects from "./components/Projects";
-import Achievements from "./components/Achievements";
-import Contact from "./components/Contact";
+
+import Navbar from "./components/Navbar/Navbar";
+import Hero from "./components/Hero/Hero";
+import Stats from "./components/Stats/Stats";
+import About from "./components/About/About";
+import Skills from "./components/Skills/Skills";
+import Projects from "./components/Projects/Projects";
+import Achievement from "./components/Achievement/Achievement";
+import Contact from "./components/Contact/Contact";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   return (
-    <>
-      <div className="bg-glow glow1"></div>
-      <div className="bg-glow glow2"></div>
+    <div className="app">
+
+      <div className="glow glow-one"></div>
+
+      <div className="glow glow-two"></div>
 
       <Navbar />
       <Hero />
@@ -20,9 +24,11 @@ function App() {
       <About />
       <Skills />
       <Projects />
-      <Achievements />
+      <Achievement />
       <Contact />
-    </>
+      <Footer />
+
+    </div>
   );
 }
 
